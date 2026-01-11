@@ -1,0 +1,27 @@
+# Render deployment configuration
+services:
+  # Backend API Service
+  - type: web
+    name: swiftlogistics-backend
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        sync: false
+    healthCheckPath: /health
+
+  # PostgreSQL Database
+  - type: pg
+    name: swiftlogistics-db
+    plan: free
+    databaseName: swiftlogistics
+    user: swiftuser
