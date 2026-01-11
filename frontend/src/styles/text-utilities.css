@@ -1,0 +1,72 @@
+/* Text Color Utilities for Dark Theme - Override dark text colors */
+
+/* Target all text within dark theme containers */
+.dark-theme .text-slate-800,
+.dark-theme .text-slate-900,
+.dark-theme h1.text-slate-800,
+.dark-theme h1.text-slate-900,
+.dark-theme h2.text-slate-800,
+.dark-theme h3.text-slate-800 {
+  color: #ffffff !important;
+}
+
+.dark-theme .text-slate-700,
+.dark-theme h3.text-slate-700 {
+  color: #e2e8f0 !important;
+}
+
+.dark-theme .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark-theme .text-slate-500,
+.dark-theme p.text-slate-500 {
+  color: #cbd5e1 !important;
+}
+
+.dark-theme .text-gray-800,
+.dark-theme .text-gray-700,
+.dark-theme .text-gray-600,
+.dark-theme .text-gray-500 {
+  color: #cbd5e1 !important;
+}
+
+.dark-theme .text-gray-400 {
+  color: #94a3b8 !important;
+}
+
+/* Ensure all headings are visible in dark theme */
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme h4,
+.dark-theme h5,
+.dark-theme h6 {
+  color: #ffffff !important;
+}
+
+/* Also target main content area */
+main .text-slate-800,
+main .text-slate-900,
+main h1.text-slate-800,
+main h2.text-slate-800,
+main h3.text-slate-800 {
+  color: #ffffff !important;
+}
+
+main .text-slate-700,
+main h3.text-slate-700 {
+  color: #e2e8f0 !important;
+}
+
+main .text-slate-500,
+main p.text-slate-500 {
+  color: #cbd5e1 !important;
+}
+
+main .text-gray-800,
+main .text-gray-700,
+main .text-gray-600,
+main .text-gray-500 {
+  color: #cbd5e1 !important;
+}

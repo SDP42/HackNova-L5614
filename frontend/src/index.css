@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './styles/dark-theme.css';
+@import './styles/dark-theme-utils.css';
+@import './styles/text-utilities.css';

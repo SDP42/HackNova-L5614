@@ -1,0 +1,251 @@
+/* Professional Logistics Theme - Cohesive Blue/Gray Palette */
+
+:root {
+  /* Background Colors - Professional Logistics Theme */
+  --bg-primary: #1a2332; /* Deep navy-blue */
+  --bg-secondary: #243447; /* Medium navy-blue */
+  --bg-tertiary: #2d4257; /* Lighter navy for cards */
+  --bg-elevated: #344a5f; /* Elevated surfaces */
+  --bg-surface: #f8fafc; /* Light surface for contrast */
+  
+  /* Accent Colors - Logistics Blue Palette */
+  --accent-primary: #2563eb; /* Primary blue */
+  --accent-secondary: #3b82f6; /* Secondary blue */
+  --accent-tertiary: #60a5fa; /* Light blue */
+  --accent-cyan: #06b6d4; /* Cyan accent */
+  
+  /* Text Colors */
+  --text-primary: #ffffff; /* White text */
+  --text-secondary: #e2e8f0; /* Light gray */
+  --text-tertiary: #cbd5e1; /* Medium gray */
+  --text-muted: #94a3b8; /* Muted gray */
+  --text-dark: #1e293b; /* Dark text for light backgrounds */
+  
+  /* Border Colors */
+  --border-primary: rgba(59, 130, 246, 0.2);
+  --border-secondary: rgba(59, 130, 246, 0.3);
+  --border-accent: rgba(37, 99, 235, 0.4);
+  
+  /* Status Colors */
+  --status-success: #10b981; /* Emerald */
+  --status-warning: #f59e0b; /* Amber */
+  --status-error: #ef4444; /* Red */
+  --status-info: #3b82f6; /* Blue */
+  
+  /* Shadows & Glows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+  --glow-blue: 0 0 15px rgba(37, 99, 235, 0.3);
+}
+
+/* Global Theme Styles */
+.dark-theme {
+  background: linear-gradient(135deg, #1a2332 0%, #243447 100%);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* Card Styles */
+.dark-card {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-primary);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+}
+
+.dark-card:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-lg), var(--glow-blue);
+  transform: translateY(-2px);
+}
+
+.dark-card-elevated {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-secondary);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Text Styles */
+.dark-text-primary {
+  color: var(--text-primary);
+}
+
+.dark-text-secondary {
+  color: var(--text-secondary);
+}
+
+.dark-text-tertiary {
+  color: var(--text-tertiary);
+}
+
+.dark-text-muted {
+  color: var(--text-muted);
+}
+
+/* Button Styles */
+.dark-btn-primary {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-md), var(--glow-blue);
+}
+
+.dark-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg), var(--glow-blue);
+  background: linear-gradient(135deg, var(--accent-secondary) 0%, var(--accent-tertiary) 100%);
+}
+
+.dark-btn-secondary {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-primary);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.dark-btn-secondary:hover {
+  background: var(--bg-tertiary);
+  border-color: var(--border-accent);
+}
+
+/* Input Styles */
+.dark-input {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-primary);
+  color: var(--text-primary);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.dark-input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1), var(--glow-blue);
+}
+
+.dark-input::placeholder {
+  color: var(--text-muted);
+}
+
+/* Status Badge Styles */
+.dark-badge-success {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.dark-badge-warning {
+  background: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.dark-badge-error {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.dark-badge-info {
+  background: rgba(59, 130, 246, 0.15);
+  color: #3b82f6;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+/* Sidebar Styles */
+.dark-sidebar {
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  border-right: 1px solid var(--border-primary);
+  box-shadow: var(--shadow-xl);
+}
+
+.dark-sidebar-item {
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.dark-sidebar-item:hover {
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--text-primary);
+}
+
+.dark-sidebar-item-active {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  color: white;
+  box-shadow: var(--glow-blue);
+}
+
+/* Table Styles */
+.dark-table {
+  background: var(--bg-tertiary);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.dark-table thead {
+  background: var(--bg-secondary);
+  border-bottom: 2px solid var(--border-primary);
+}
+
+.dark-table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  padding: 1rem;
+}
+
+.dark-table td {
+  color: var(--text-primary);
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-primary);
+}
+
+.dark-table tr:hover {
+  background: rgba(37, 99, 235, 0.05);
+}
+
+/* Scrollbar Styles */
+.dark-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark-scrollbar::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+.dark-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-secondary);
+  border-radius: 4px;
+}
+
+.dark-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Utility Classes */
+.dark-gradient-primary {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+}
+
+.dark-gradient-secondary {
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
+}
+
+.dark-glow-blue {
+  box-shadow: var(--glow-blue);
+}

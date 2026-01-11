@@ -1,0 +1,408 @@
+.landing-page {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #1a0033 0%, #000000 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stars-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.stars-layer {
+  position: absolute;
+  width: 200%;
+  height: 100%;
+  will-change: transform;
+}
+
+.stars-layer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  background: transparent;
+  border-radius: 50%;
+}
+
+.stars-layer-1 {
+  opacity: 0.8;
+  animation: moveStars1 25s linear infinite;
+}
+
+.stars-layer-1::before {
+  box-shadow: 
+    50px 80px #ffffff,
+    150px 120px #ffffff,
+    250px 40px #ffffff,
+    350px 200px #ffffff,
+    450px 60px #ffffff,
+    550px 180px #ffffff,
+    650px 100px #ffffff,
+    750px 220px #ffffff,
+    850px 20px #ffffff,
+    950px 160px #ffffff,
+    1050px 140px #ffffff,
+    1150px 240px #ffffff,
+    1250px 30px #ffffff,
+    1350px 190px #ffffff,
+    1450px 70px #ffffff,
+    1550px 210px #ffffff,
+    1650px 50px #ffffff,
+    1750px 170px #ffffff,
+    1850px 130px #ffffff,
+    1950px 230px #ffffff,
+    100px 300px #ffffff,
+    200px 280px #ffffff,
+    300px 320px #ffffff,
+    400px 260px #ffffff,
+    500px 340px #ffffff,
+    600px 300px #ffffff,
+    700px 360px #ffffff,
+    800px 280px #ffffff,
+    900px 380px #ffffff,
+    1000px 310px #ffffff,
+    1100px 350px #ffffff,
+    1200px 290px #ffffff,
+    1300px 370px #ffffff,
+    1400px 330px #ffffff,
+    1500px 310px #ffffff,
+    1600px 390px #ffffff,
+    1700px 270px #ffffff,
+    1800px 350px #ffffff,
+    1900px 290px #ffffff,
+    150px 450px #ffffff,
+    250px 430px #ffffff,
+    350px 470px #ffffff,
+    450px 410px #ffffff,
+    550px 490px #ffffff,
+    650px 450px #ffffff,
+    750px 510px #ffffff,
+    850px 430px #ffffff,
+    950px 530px #ffffff,
+    1050px 460px #ffffff,
+    1150px 500px #ffffff,
+    1250px 440px #ffffff,
+    1350px 520px #ffffff,
+    1450px 480px #ffffff,
+    1550px 460px #ffffff,
+    1650px 540px #ffffff,
+    1750px 420px #ffffff,
+    1850px 500px #ffffff,
+    1950px 440px #ffffff;
+}
+
+.stars-layer-2 {
+  opacity: 0.6;
+  animation: moveStars2 35s linear infinite;
+}
+
+.stars-layer-2::before {
+  box-shadow: 
+    80px 100px 1.5px 1.5px #b886ff,
+    180px 140px 1px 1px #b886ff,
+    280px 60px 1.5px 1.5px #b886ff,
+    380px 220px 1px 1px #b886ff,
+    480px 80px 1.5px 1.5px #b886ff,
+    580px 200px 1px 1px #b886ff,
+    680px 120px 1.5px 1.5px #b886ff,
+    780px 240px 1px 1px #b886ff,
+    880px 40px 1.5px 1.5px #b886ff,
+    980px 180px 1px 1px #b886ff,
+    1080px 160px 1.5px 1.5px #b886ff,
+    1180px 260px 1px 1px #b886ff,
+    1280px 50px 1.5px 1.5px #b886ff,
+    1380px 210px 1px 1px #b886ff,
+    1480px 90px 1.5px 1.5px #b886ff,
+    1580px 230px 1px 1px #b886ff,
+    1680px 70px 1.5px 1.5px #b886ff,
+    1780px 190px 1px 1px #b886ff,
+    1880px 150px 1.5px 1.5px #b886ff,
+    1980px 250px 1px 1px #b886ff,
+    130px 320px 1.5px 1.5px #b886ff,
+    230px 340px 1px 1px #b886ff,
+    330px 300px 1.5px 1.5px #b886ff,
+    430px 380px 1px 1px #b886ff,
+    530px 360px 1.5px 1.5px #b886ff,
+    630px 320px 1px 1px #b886ff,
+    730px 400px 1.5px 1.5px #b886ff,
+    830px 340px 1px 1px #b886ff,
+    930px 420px 1.5px 1.5px #b886ff,
+    1030px 380px 1px 1px #b886ff,
+    1130px 440px 1.5px 1.5px #b886ff,
+    1230px 360px 1px 1px #b886ff,
+    1330px 480px 1.5px 1.5px #b886ff,
+    1430px 400px 1px 1px #b886ff,
+    1530px 460px 1.5px 1.5px #b886ff,
+    1630px 380px 1px 1px #b886ff,
+    1730px 500px 1.5px 1.5px #b886ff,
+    1830px 420px 1px 1px #b886ff,
+    1930px 440px 1.5px 1.5px #b886ff,
+    180px 480px 1px 1px #b886ff,
+    280px 500px 1.5px 1.5px #b886ff,
+    380px 460px 1px 1px #b886ff,
+    480px 540px 1.5px 1.5px #b886ff,
+    580px 520px 1px 1px #b886ff,
+    680px 480px 1.5px 1.5px #b886ff,
+    780px 560px 1px 1px #b886ff,
+    880px 500px 1.5px 1.5px #b886ff,
+    980px 580px 1px 1px #b886ff,
+    1080px 540px 1.5px 1.5px #b886ff,
+    1180px 600px 1px 1px #b886ff,
+    1280px 520px 1.5px 1.5px #b886ff,
+    1380px 580px 1px 1px #b886ff,
+    1480px 560px 1.5px 1.5px #b886ff,
+    1580px 620px 1px 1px #b886ff,
+    1680px 540px 1.5px 1.5px #b886ff,
+    1780px 600px 1px 1px #b886ff,
+    1880px 580px 1.5px 1.5px #b886ff,
+    1980px 620px 1px 1px #b886ff;
+}
+
+.stars-layer-3 {
+  opacity: 0.4;
+  animation: moveStars3 50s linear infinite;
+}
+
+.stars-layer-3::before {
+  box-shadow: 
+    120px 90px 1px 1px #e6ccff,
+    220px 130px 0.5px 0.5px #e6ccff,
+    320px 50px 1px 1px #e6ccff,
+    420px 210px 0.5px 0.5px #e6ccff,
+    520px 70px 1px 1px #e6ccff,
+    620px 190px 0.5px 0.5px #e6ccff,
+    720px 110px 1px 1px #e6ccff,
+    820px 230px 0.5px 0.5px #e6ccff,
+    920px 30px 1px 1px #e6ccff,
+    1020px 170px 0.5px 0.5px #e6ccff,
+    1120px 150px 1px 1px #e6ccff,
+    1220px 250px 0.5px 0.5px #e6ccff,
+    1320px 40px 1px 1px #e6ccff,
+    1420px 200px 0.5px 0.5px #e6ccff,
+    1520px 80px 1px 1px #e6ccff,
+    1620px 220px 0.5px 0.5px #e6ccff,
+    1720px 60px 1px 1px #e6ccff,
+    1820px 180px 0.5px 0.5px #e6ccff,
+    1920px 140px 1px 1px #e6ccff,
+    2020px 240px 0.5px 0.5px #e6ccff,
+    160px 310px 1px 1px #e6ccff,
+    260px 330px 0.5px 0.5px #e6ccff,
+    360px 290px 1px 1px #e6ccff,
+    460px 370px 0.5px 0.5px #e6ccff,
+    560px 350px 1px 1px #e6ccff,
+    660px 310px 0.5px 0.5px #e6ccff,
+    760px 390px 1px 1px #e6ccff,
+    860px 330px 0.5px 0.5px #e6ccff,
+    960px 410px 1px 1px #e6ccff,
+    1060px 370px 0.5px 0.5px #e6ccff,
+    1160px 430px 1px 1px #e6ccff,
+    1260px 350px 0.5px 0.5px #e6ccff,
+    1360px 470px 1px 1px #e6ccff,
+    1460px 390px 0.5px 0.5px #e6ccff,
+    1560px 450px 1px 1px #e6ccff,
+    1660px 370px 0.5px 0.5px #e6ccff,
+    1760px 490px 1px 1px #e6ccff,
+    1860px 410px 0.5px 0.5px #e6ccff,
+    1960px 430px 1px 1px #e6ccff,
+    210px 470px 0.5px 0.5px #e6ccff,
+    310px 490px 1px 1px #e6ccff,
+    410px 450px 0.5px 0.5px #e6ccff,
+    510px 530px 1px 1px #e6ccff,
+    610px 510px 0.5px 0.5px #e6ccff,
+    710px 470px 1px 1px #e6ccff,
+    810px 550px 0.5px 0.5px #e6ccff,
+    910px 490px 1px 1px #e6ccff,
+    1010px 570px 0.5px 0.5px #e6ccff,
+    1110px 530px 1px 1px #e6ccff,
+    1210px 590px 0.5px 0.5px #e6ccff,
+    1310px 510px 1px 1px #e6ccff,
+    1410px 570px 0.5px 0.5px #e6ccff,
+    1510px 550px 1px 1px #e6ccff,
+    1610px 610px 0.5px 0.5px #e6ccff,
+    1710px 530px 1px 1px #e6ccff,
+    1810px 590px 0.5px 0.5px #e6ccff,
+    1910px 570px 1px 1px #e6ccff,
+    2010px 610px 0.5px 0.5px #e6ccff;
+}
+
+@keyframes moveStars1 {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes moveStars2 {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes moveStars3 {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: clamp(3.5rem, 12vw, 8rem);
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  line-height: 1.1;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  text-shadow: 
+    0 0 10px rgba(186, 134, 255, 0.5),
+    0 0 20px rgba(186, 134, 255, 0.4),
+    0 0 30px rgba(186, 134, 255, 0.3),
+    0 0 40px rgba(186, 134, 255, 0.2),
+    0 0 70px rgba(186, 134, 255, 0.1);
+  animation: floatText 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 3vw, 1.75rem);
+  font-weight: 300;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 1.5rem 0 0 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  text-shadow: 0 2px 10px rgba(186, 134, 255, 0.3);
+}
+
+@keyframes floatText {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.cta-button {
+  margin-top: 3rem;
+  padding: 1.25rem 3rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(186, 134, 255, 0.9) 0%, rgba(138, 43, 226, 0.9) 100%);
+  border: 2px solid rgba(186, 134, 255, 0.5);
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  box-shadow: 
+    0 0 20px rgba(186, 134, 255, 0.3),
+    0 4px 15px rgba(0, 0, 0, 0.3);
+  will-change: transform, box-shadow;
+}
+
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.cta-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 
+    0 0 30px rgba(186, 134, 255, 0.6),
+    0 8px 25px rgba(0, 0, 0, 0.4);
+  border-color: rgba(186, 134, 255, 0.8);
+  background: linear-gradient(135deg, rgba(186, 134, 255, 1) 0%, rgba(138, 43, 226, 1) 100%);
+}
+
+.cta-button:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.cta-button:active {
+  transform: translateY(-2px);
+  transition: transform 0.1s;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: clamp(2.5rem, 10vw, 5rem);
+    letter-spacing: 0.05em;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(0.875rem, 2.5vw, 1.25rem);
+    letter-spacing: 0.3em;
+    margin-top: 1rem;
+  }
+
+  .cta-button {
+    margin-top: 2rem;
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content {
+    padding: 1rem;
+  }
+
+  .cta-button {
+    padding: 0.875rem 2rem;
+    font-size: 0.9375rem;
+  }
+}
